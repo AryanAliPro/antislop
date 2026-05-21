@@ -1,8 +1,14 @@
 # AntiSlop
 
-The custom-web-design skill for AI agents that keeps websites from looking like generic template slop.
+The custom-web-design skill for Gemini that keeps websites from looking like generic template slop.
 
 AntiSlop pushes HTML-first website builds toward bespoke layout, stronger image direction, richer typography, tasteful GSAP motion, Lottie moments, and micro-interactions that feel intentionally crafted. It explicitly avoids glassmorphism, simple glass panels, cyber-neon palettes, and predictable website section patterns.
+
+## Compatibility
+
+AntiSlop is currently made for Gemini only.
+
+Support for other tools and agents is coming soon.
 
 ## Install
 
@@ -18,7 +24,7 @@ Install the single skill by name:
 npx skills add https://github.com/AryanAliPro/antislop --skill "antislop"
 ```
 
-You can also copy `skills/antislop/SKILL.md` into a project or paste it into Codex, ChatGPT, Claude Code, Cursor, or another coding agent that supports portable skills.
+For now, use `skills/antislop/SKILL.md` with Gemini. Other tool-specific versions are planned.
 
 ## Skill
 
