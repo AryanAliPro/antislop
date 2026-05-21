@@ -1,0 +1,4 @@
+interface:
+  display_name: "AntiSlop"
+  short_description: "Custom, non-template website design direction for HTML builds."
+  default_prompt: "Use AntiSlop to design and build a custom HTML website that avoids generic templates, glassmorphism, cyber colors, and bland layout patterns."
